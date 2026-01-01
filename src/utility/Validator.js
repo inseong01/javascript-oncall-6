@@ -1,4 +1,4 @@
-import { DAYS } from "../const/const"
+import { DAYS } from "../const/const.js"
 
 
 export class Validator {
