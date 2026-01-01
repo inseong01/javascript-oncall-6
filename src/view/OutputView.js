@@ -1,5 +1,5 @@
 import { Console } from "@woowacourse/mission-utils";
-import { PUBLIC_DAYS } from "../const/const";
+import { PUBLIC_DAYS } from "../const/const.js";
 
 export class OutputView {
   print(prompt) {

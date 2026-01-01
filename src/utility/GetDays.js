@@ -1,4 +1,4 @@
-import { DAYS, MONTH_DAYS } from "../const/const"
+import { DAYS, MONTH_DAYS } from "../const/const.js"
 
 export function getDay(month, startDay) {
   const startDayIdx = DAYS.findIndex((day) => day === startDay)
